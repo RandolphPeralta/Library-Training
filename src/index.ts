@@ -30,11 +30,14 @@ const loanservice = new Service<Loan>(repositoryloan, loanvalidator);
 const studentservice = new Service<Student>(repositorystudent, studentvalidator);
 const bookservice = new Service<Book>(repositorybook, bookvalidator);
 
+// Para que te sirva en consola (osea npm run star:terminal) debes descomentar las clases de consola y comentar las clasesweb 
 // const studentconsole = new Studentconsole(studentservice, loanservice);
 // const bookconsole = new Bookconsole(bookservice);
 // const loanconsole = new LoanConsole(studentservice, bookservice, loanservice);
 
 // const menu = new MenuConsole(studentconsole, bookconsole, loanconsole);
+// const app = new App(menu);
+// app.run();
 
 const studentWeb = new StudentWeb(studentservice, loanservice);
 const bookWeb = new BookWeb(bookservice);
